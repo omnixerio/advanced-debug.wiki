@@ -36,5 +36,6 @@ public class AdvancedDebugExtension implements IAdvDebugExt {
 }
 ```
 
+## Further information
 *For creating a debug page click [here]().*  
 *For creating a formatter click [here]().*
