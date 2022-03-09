@@ -2,9 +2,16 @@ On this page you can learn how to make an extension.
 
 ## Add dependency
 In your `build.gradle` add the following code in the `dependencies {...}` section:
-```groovy
+```gradle
 compileOnly fg.deobf(group: "com.ultreon.mods", name: "advanced-debug", version: "1.1.0", classifier: "api", changing: true)
 runtimeOnly fg.deobf(group: "com.ultreon.mods", name: "advanced-debug", version: "1.1.0", changing: true)
+```
+It also needs a repository, so add the following code in the `repositories {...}` section:
+```gradle
+maven {
+    name "AdvancedDebugMaven"
+    url "https://github.com/Ultreon/advanced-debug/raw/main/.maven_repo/"
+}
 ```
 
 The line with the `compileOnly` part is for the API, so you don't have any other classes that isn't needed for the extension.  
