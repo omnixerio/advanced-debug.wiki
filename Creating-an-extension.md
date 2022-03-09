@@ -13,7 +13,7 @@ Then the line with the `runtimeOnly` part makes it so you can test your code fro
 ## Create the extension class.
 We start with a simple class;
 ```java
-@AdvDebugExt(modId = Main.MOD_ID) // We expect that 'Main.MOD_ID' refers to the mod id of the mod that makes this extension.
+@AdvDebugExt(modId = Main.MOD_ID) // We expect that 'Main.MOD_ID' refers to the id of the compatibilty mod.
 public class AdvancedDebugExtension implements IAdvDebugExt {
 
 }
@@ -22,7 +22,7 @@ Here you have the basic class. The part with `@AdvDebugExt(...)` is an annotatio
 And it also implements `IAdvDebugExt`, this is for the methods it needs to have. These methods are `initPages` and `initFormatters`.  
 So now, we implement these methods:
 ```java
-@AdvDebugExt(modId = Main.MOD_ID) // We expect that 'Main.MOD_ID' refers to the mod id of the mod that makes this extension.
+@AdvDebugExt(modId = Main.MOD_ID) // We expect that 'Main.MOD_ID' refers to the id of the compatibilty mod.
 public class AdvancedDebugExtension implements IAdvDebugExt {
     @Override
     public void initPages(IInitPagesEvent evt) {
