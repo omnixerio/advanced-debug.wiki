@@ -1,4 +1,3 @@
-# Create an extension
 On this page you can learn how to make an extension.
 
 ## Add dependency
