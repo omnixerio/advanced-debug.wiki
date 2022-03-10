@@ -42,7 +42,7 @@ sb.append(format(foo.bar()));
 sb.append(ChatFormatting.WHITE).append(" ");
 sb.append(format(foo.baz()));
 ```
-We have some rules in the formatting to have consistent formatting used in all mods. The rules can be found [here]().
+We have some rules in the formatting to have consistent formatting used in all mods. The rules can be found [here](Formatting-rules).
 
 Now we have the parts done, let's assemble it;
 ```java
