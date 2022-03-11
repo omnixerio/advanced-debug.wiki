@@ -5,7 +5,7 @@ These are the formatting rules:
 |--------------|----------------------|---------------------------------------------------------------|---------------------------------------------------|
 | Registerable | `<namespace>:<path>` | Namespace is dark green, path is light green with gray colon. | The namespace and path are from the registry name |
 | Enum         | `<name>`             | Gold                                                          |                                                   |
-| Map<?,?>     | *See source code*    |                                                               |                                                   |
+| Map&lt;?,?>     | *See source code*    |                                                               |                                                   |
 | Set<?>       | *See source code*    |                                                               |                                                   |
 | List<?>      | *See source code*    |                                                               |                                                   |
 | Tuples       | ...                  | Gray colored separator, ‘&lt;’ and ‘&gt:’, formatted content. | Would be comma separated with ‘&lt;’ and ‘&gt’.   |
