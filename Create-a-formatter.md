@@ -16,6 +16,8 @@ public class ExtFormatters {
 
 The first line inside the class you will see the private `REGISTRY` constant, this is used so you don't have to write by every formatter the same thing.  
 And then we have the `initClass()` method; this will be used to initialize the class, and all constant fields of the formatters inside the class.  
+
+## Create the formatter
 So, let's start making one. Assuming we have a class we want to format in a specific way for our Debug Page.  
 In this case we have this example class:
 ```java
@@ -35,6 +37,8 @@ public void format(Foo foo, IFormatterContext context) {
     // Do formatting here
 }
 ```
+
+## Formatting 
 Now let's do the formatting itself;
 ```java
 context.className("foo")
@@ -44,6 +48,7 @@ context.className("foo")
 ```
 We have some rules in the formatting to have consistent formatting used in all mods. The rules can be found [here](Formatting-rules).
 
+## Finalize
 Now we have the parts done, let's assemble it;
 ```java
 public class ExtFormatters {
