@@ -1,6 +1,7 @@
 On this page you can learn how to make an extension.
 
 ## Add dependency
+###### Note: you need to add the Architectury API to the dependencies too.
 In your `build.gradle` add the following code in the `dependencies {...}` section:
  * Forge  
    ```gradle
@@ -27,13 +28,6 @@ It also needs a repository, so add the following code in the `repositories {...}
    maven {
        name "Jitpack"
        url "https://jitpack.io/"
-   }
-   ```
- * Kotlin DSL
-   ```kotlin
-   maven {
-       name = "Jitpack"
-       url = uri("https://jitpack.io/")
    }
    ```
 
