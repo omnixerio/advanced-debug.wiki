@@ -31,16 +31,16 @@ The Formatter class is abstract too, so we need to implement some things.
 It needs to implement the `format(...)` method. The method has the instance of the class in the constructor, and a string builder.  
 ```java
 @Override
-public void format(Foo foo, StringBuilder sb) {
+public void format(Foo foo, IFormatterContext context) {
     // Do formatting here
 }
 ```
 Now let's do the formatting itself;
 ```java
-sb.append(ChatFormatting.LIGHT_PURPLE).append("foo: ");
-sb.append(format(foo.bar()));
-sb.append(ChatFormatting.WHITE).append(" ");
-sb.append(format(foo.baz()));
+context.className("foo")
+    .other(foo.bar())
+    .space()
+    .parameter("baz", foo.baz());
 ```
 We have some rules in the formatting to have consistent formatting used in all mods. The rules can be found [here](Formatting-rules).
 
@@ -51,15 +51,15 @@ public class ExtFormatters {
 
     public static final Formatter<Foo> FOO = REGISTRY.register(new Formatter<>(Foo.class, Main.res("foo")) {
         @Override
-        public void format(Foo foo, StringBuilder sb) {
-            sb.append(ChatFormatting.LIGHT_PURPLE).append("foo: ");
-            sb.append(format(foo.bar()));
-            sb.append(ChatFormatting.WHITE).append(" ");
-            sb.append(format(foo.baz()));
+        public void format(Foo foo, IFormatterContext context) {
+            context.className("foo")
+                .other(foo.bar())
+                .space()
+                .parameter("baz", foo.baz());
         }
     });
 
-    public static void initClass() {
+    public static void nopInit() {
 
     }
 }
