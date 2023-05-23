@@ -1,1 +1,1 @@
-Curseforge [link](https://www.curseforge.com/minecraft/mc-mods/advanced-debug).
+Download @ [CurseForge](https://www.curseforge.com/minecraft/mc-mods/advanced-debug) and [Modrinth](https://modrinth.com/mod/advanced-debug).
